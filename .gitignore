@@ -1,0 +1,11 @@
+﻿node_modules/
+out/
+release/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+_fix.js
+_append_app.js

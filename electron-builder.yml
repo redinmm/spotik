@@ -1,0 +1,15 @@
+appId: com.spotik.app
+productName: Spotik
+directories:
+  buildResources: resources
+  output: release
+files:
+  - out/**
+  - package.json
+win:
+  target:
+    - target: portable
+      arch:
+        - x64
+  artifactName: --portable.
+asar: true
